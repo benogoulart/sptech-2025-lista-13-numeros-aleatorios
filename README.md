@@ -1,61 +1,56 @@
+<p align="center">
+  <strong>sptech-2025-lista-13-numeros-aleatorios</strong>
+</p>
 
-# Lista 13 – Números Aleatórios (SPTech)
+<p align="center">
+  <sub>Lista 13 - numeros aleatorios em JavaScript (SPTech, 2025).</sub>
+</p>
 
-Este repositório contém a resolução completa da **Lista 13** da disciplina de **Algoritmos 2025/1**, ministrada na **SPTech**. A lista trabalha conceitos de geração de números aleatórios utilizando **HTML** e **JavaScript**, abordando interatividade com botões, condicionais, sorteios, simulações de jogos e desafios lógicos.
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="HTML/JavaScript">
+  <img src="https://img.shields.io/badge/Ano-2025-1F6FEB?style=flat" alt="Ano: 2025">
+  <img src="https://img.shields.io/badge/Status-Ativo-2EA043?style=flat" alt="Status: Ativo">
+</p>
 
-## 🚀 Tecnologias utilizadas
-
-- HTML5
-- CSS3 (opcional)
-- JavaScript (puro)
-
-## 📚 Exercícios resolvidos
-
-1. Sorteio de número entre 0 e 0,9999 e arredondamento  
-2. Simulação de dado de 6 lados  
-3. Sorteio de nota com 1 casa decimal  
-4. Jo Ken Pô (versão simples)  
-5. Sorteio de hora do dia com saudação  
-6. Números cabalísticos (com mensagens personalizadas)  
-7. Sistema de notas e frequência de aluno com verificação de aprovação  
-8. Jo Ken Pô para dois jogadores com resultado  
-9. Notas e frequências com intervalos personalizados  
-10. Disputa de dados entre dois jogadores  
-11. Sorteio de escudos de times paulistas  
-12. Dado com imagem do lado sorteado  
-13. Jo Ken Pô com imagens  
-14. Avaliação aleatória com emojis  
-15. Média das avaliações com emoji correspondente  
-16. Jo Ken Pô com imagens para 2 jogadores e explicação da vitória  
-17. Sorteio até o número da sorte do usuário  
-18. 🐢 Corrida de Rua – **FIVE TURTLES** (simulação completa com estatísticas)
-
-## 📂 Organização do projeto
-
-Cada exercício está em um arquivo ou pasta separado, identificado com seu número correspondente, por exemplo:
-
-```
-📁 lista13-numeros-aleatorios/
-├── exercicio01.html
-├── exercicio02.html
-...
-├── exercicio18-five-turtles/
-│   ├── index.html
-│   └── script.js
-```
-
-## 🎓 Sobre
-
-Este projeto foi desenvolvido como prática acadêmica e tem como objetivo fortalecer o domínio sobre:
-- Geração de números aleatórios
-- Manipulação do DOM com JS
-- Controle de fluxo com `if`, `else`, `switch`
-- Lógica de jogos simples e simulações
-
-## 📄 Licença
-
-Este repositório está sob a licença [MIT](LICENSE).
+<p align="center">
+  <a href="#sobre">Sobre</a> •
+  <a href="#tecnologias">Tecnologias</a> •
+  <a href="#como-executar">Como executar</a> •
+  <a href="#estrutura">Estrutura</a> •
+  <a href="#contexto">Contexto</a>
+</p>
 
 ---
 
-💡 Dúvidas, sugestões ou melhorias? Fique à vontade para abrir uma _issue_ ou enviar um _pull request_.
+## Sobre
+
+Lista de exercicios sobre numeros aleatorios em JavaScript.
+
+## Tecnologias
+
+| Tecnologia | Detalhe |
+|---|---|
+| HTML/JavaScript | Linguagem/stack principal |
+| SPTech | Instituição / disciplina |
+| 2025 | Ano |
+
+## Como executar
+
+```bash
+Abra o arquivo HTML no navegador.
+```
+
+## Estrutura
+
+Arquivos HTML/JS com os exercicios da lista.
+
+## Contexto
+
+- **Instituição:** SPTech
+- **Ano:** 2025
+- **Tipo:** Projeto escolar / exercício
+- **Repositório original:** `Lista-13-NumerosAleatorios`
+
+## Licença
+
+Este repositório está sob a licença [MIT](LICENSE).
